@@ -89,4 +89,10 @@ npm test
 ## Destek
 
 Tekin Teknoloji · [tekinteknoloji.com](https://tekinteknoloji.com) · Kurumsal BT desteği mi lazım? → tekinteknoloji.com
-Ücretsiz ve reklamsız, telemetri yoktur. ❤ Destek ol: [GitHub Sponsors](https://github.com/sponsors/tekinteknoloji)
+Kişisel, ticari olmayan kullanım ücretsizdir. Reklam ve telemetri yoktur. ❤ Destek ol: [GitHub Sponsors](https://github.com/sponsors/tekinteknoloji)
+
+## Lisans
+
+Bu sürüm [TT Lisans (Tekin Teknoloji Lisansı) 1.0](LICENSE) kapsamındadır. Kişisel ve ticari olmayan kullanım ücretsizdir. İşletme içi kullanım ve müşteri adına yapılan çalışmalar dahil ticari kullanım için önceden ücretli, yazılı lisans alınmalıdır.
+
+[Ticari lisans talebi açın](https://github.com/tekinteknoloji/tekin-arac-merkezi/issues/new?title=Ticari%20lisans%20talebi). Talepler herkese açıktır. Kişisel veya gizli bilgi paylaşmayın.

@@ -1,21 +1,31 @@
-MIT License
-
+TT Lisans (Tekin Teknoloji Lisansı) 1.0
 Copyright (c) 2026 Tekin Teknoloji (https://tekinteknoloji.com)
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Kapsam
+Bu koşullar Tekin Araç Merkezi kaynak kodu, derlenmiş uygulama, kurulum paketi ve belgeleri
+için geçerlidir. Üçüncü taraf bileşenlerinin kendi lisansları saklıdır.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. Ücretsiz kişisel kullanım
+Gerçek kişiler kendi özel, ticari olmayan amaçları için yazılımı ücretsiz
+indirebilir, kurabilir, kullanabilir, inceleyebilir, derleyebilir, kişisel
+ihtiyaçları için değiştirebilir ve yedekleyebilir. Hak bildirimleri korunmalıdır.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. Ücretli ticari kullanım
+Bir işletmenin iç faaliyetlerinde, işveren veya müşteri adına, mesleki
+faaliyette, ücretli hizmet sunumunda veya gelir elde etmek amacıyla kullanım
+için önceden hak sahibinden yazılı, ücretli ticari lisans alınmalıdır.
+Bu koşul değiştirilmiş sürümler için de geçerlidir. Ücret, süre ve kullanıcı
+kapsamı ayrı sözleşmede belirlenir. Talep göndermek kullanım izni sağlamaz.
+Başvuru adresi https://github.com/tekinteknoloji/tekin-arac-merkezi/issues
+
+4. Diğer haklar
+GitHub hizmet koşullarının herkese açık depolar için tanıdığı görüntüleme
+ve platform içinde çatallama hakları ile emredici yasal haklar saklıdır.
+Bunların dışında yeniden dağıtım, satış, alt lisanslama, başka ürüne dahil
+etme ve burada açıkça izin verilmeyen kullanımlar yazılı izin gerektirir.
+
+5. Garanti ve sorumluluk
+Yazılım olduğu gibi sunulur. Yürürlükteki hukukun izin verdiği ölçüde
+hatasız çalışma veya veri kaybı olmayacağı garanti edilmez. Kullanıcı
+aktarım öncesinde yedek almalıdır. Kanunen sınırlandırılamayan sorumluluklar
+saklıdır.
